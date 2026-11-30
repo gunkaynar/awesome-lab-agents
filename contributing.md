@@ -77,7 +77,16 @@ It does not cover optimisation over previously collected datasets, a single mult
 
 Apply the tag when the best available evidence establishes all three, at whatever level of the paper supplies it (title, abstract, figure legends, methods or results), and say in your pull request which level that was. Read beyond the abstract when an abstract sentence is ambiguous about whether the optimisation was physical. Leave the tag off when the accessible evidence does not establish it.
 
-Boundary case for reference: k-agents carries the tag. Humans write its natural-language transition rules, but the agents judge each experiment's result and choose the next stage across hours of unattended operation, which sits closer to in than out.
+#### Selection versus repair
+
+This refines the exclusion for iterating toward a goal within one task.
+
+- **Selection** qualifies: the agent chooses which experiment to run next from what earlier physical results taught it, so the compositions, conditions or hypotheses change from round to round.
+- **Repair** does not qualify: the agent iterates to make one experiment succeed, such as re-running after drift, fixing a failed step or converging an alignment. The experiment stays the same and only its execution is corrected.
+
+Worked examples. Repair, no tag: LLM-directed SPM's drift compensation, ProtoPilot's fixes to failed assembly steps, the AI X-ray Scientist's crystal alignment, Quailbot's tip conditioning and Auctopus's re-run of its calibration-law test after signal drift. Selection, tagged: CRESt's choice of catalyst chemistries, the GPT-5 autonomous lab's reaction compositions and the colour-formulation testbed's dye mixtures, where each round proposes a new candidate from the previous results.
+
+Boundary case for reference: k-agents carries the tag, and the selection-versus-repair wording does not change that ruling. Calibrating a parameter is convergence, which on its own would be repair, but the agents judge each experiment's result and choose which kind of experiment to run next across hours of unattended operation, which is selection among experiment types. Humans write the natural-language transition rules, which keeps it at the boundary rather than clearly in.
 
 ## Sorting
 

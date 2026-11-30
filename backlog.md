@@ -8,6 +8,7 @@ Candidate entries whose paper, venue or hardware details still need checking. To
 - Large language models do not replace chemists in a closed-loop catalysis experiment. Andrew Ian Cooper, Qi Jie Yeow, Ziheng Xiao, Mengjia Zhu, Abdoulatif Cissé, Xenophon Evangelopoulos and Charlotte Boott. Research Square 2026 (doi:10.21203/rs.3.rs-10032842/v1).
 - LAB-Bench protocol tasks (ProtocolQA and related subsets) — candidate under the protocol-reasoning rule in contributing.md; check whether to list LAB-Bench as a whole or only its protocol subsets.
 - BioPlanner — protocol-planning benchmark (BioProt); candidate under the protocol-reasoning rule; venue and version still to check.
+- BioLab bench — execution-grounded protocol benchmark from the ProtoPilot paper (arXiv 2606.31763), currently described inside the ProtoPilot entry. It earns its own Benchmarks & Simulation entry once its code or data is released.
 - BioLP-bench — biological lab-protocol benchmark; candidate under the protocol-reasoning rule; venue and version still to check.
 
 ## Notes
