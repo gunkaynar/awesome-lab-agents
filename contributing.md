@@ -73,6 +73,8 @@ All three must hold:
 2. The selection used results from physical experiments it had just run.
 3. This happened across several rounds, with no human choosing between rounds.
 
+Humans setting or changing the objective, including mid-campaign, do not break the loop; humans choosing which experiments to run between rounds do.
+
 It does not cover optimisation over previously collected datasets, a single multi-step workflow run on hardware, iterating toward a goal within one task such as aligning a crystal or conditioning a tip, or process control that adjusts operating conditions rather than choosing experiments.
 
 Apply the tag when the best available evidence establishes all three, at whatever level of the paper supplies it (title, abstract, figure legends, methods or results), and say in your pull request which level that was. Read beyond the abstract when an abstract sentence is ambiguous about whether the optimisation was physical. Leave the tag off when the accessible evidence does not establish it.
@@ -112,6 +114,8 @@ If unsure, suggest a section in your pull request and a maintainer will help.
 A specification belongs in Lab Tooling only once an implementation of it runs on real hardware somewhere: the Model Hardware Standard qualifies through partner deployments (tagged Self-Reported), SiLA 2 and OPC UA through existing implementations, while LAP was removed because it has no implementation yet and returns once its reference implementation runs on an instrument.
 
 Benchmarks of laboratory-protocol reasoning, such as BioProBench, belong in Benchmarks & Simulation even when they are text-only, because protocol understanding is a prerequisite for agents that run experiments. Their descriptions say that they are text-only.
+
+Benchmarks that their own paper frames as biosecurity or dual-use capability evaluations are listed by title, venue and purpose only, with no task-level detail; ABC-Bench is the confirmed case. Where that framing cannot be confirmed but the paper sits in that context, through its references, its stated audience or the evaluations it positions itself alongside, the same treatment applies by default; BioLP-bench is the default case, since its full text was inaccessible when it was listed and its abstract and references place it among biological-risk evaluations.
 
 Foundations admits systems without a foundation-model agent only if they are autonomous laboratories: they select their own subsequent experiments from physical results and pass the Closed-Loop test. Robotic automation that runs a predefined design, however large, does not qualify.
 
